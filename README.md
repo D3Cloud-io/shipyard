@@ -176,3 +176,11 @@ report a vulnerability.
 ## License
 
 Apache-2.0. See `LICENSE`.
+
+## Development has stopped
+
+Shipyard is no longer being developed. The code stays here, public and under Apache-2.0, exactly as
+it was left: fork it, read it, run it. Issues and pull requests will not be answered, no new
+releases or images will be published, and security reports will not be fixed here. Its author has
+moved on to a private successor that folds deployment, vulnerability watching and secrets into one
+tool.
