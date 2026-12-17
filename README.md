@@ -27,6 +27,7 @@ overwrite each other's deploys.
   build, through the same gates as any other deploy.
 
 See `docs/manifests/README.md` for the manifest format and `CLAUDE.md` for the full non-negotiables.
+Coding agents: start with `AGENTS.md` (setup, commands, non-negotiables and rules).
 
 ## Why not Coolify, Dokploy, Komodo, Kamal…
 
